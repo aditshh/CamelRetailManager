@@ -1,2 +1,2 @@
 # CamelRetailManager
-A start-to-finish system. ref - tim corey 
+A *start-to-finish* system. ref - tim corey 
