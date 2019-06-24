@@ -5,6 +5,10 @@ VisualStudioVersion = 16.0.28803.452
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CRMDataManager", "CRMDataManager\CRMDataManager.csproj", "{2A22AEE2-DAA4-4F3D-A488-1712C671A2FC}"
 EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "InterfaceEngineData", "InterfaceEngineData\InterfaceEngineData.sqlproj", "{0B03F759-187F-49A2-85A3-7E978ACE807D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LiveMappingDesktopUI", "LiveMappingDesktopUI\LiveMappingDesktopUI.csproj", "{1EE08452-C10F-4A2F-B089-D035B133306D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,16 @@ Global
 		{2A22AEE2-DAA4-4F3D-A488-1712C671A2FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2A22AEE2-DAA4-4F3D-A488-1712C671A2FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2A22AEE2-DAA4-4F3D-A488-1712C671A2FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B03F759-187F-49A2-85A3-7E978ACE807D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B03F759-187F-49A2-85A3-7E978ACE807D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B03F759-187F-49A2-85A3-7E978ACE807D}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{0B03F759-187F-49A2-85A3-7E978ACE807D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B03F759-187F-49A2-85A3-7E978ACE807D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B03F759-187F-49A2-85A3-7E978ACE807D}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{1EE08452-C10F-4A2F-B089-D035B133306D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EE08452-C10F-4A2F-B089-D035B133306D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EE08452-C10F-4A2F-B089-D035B133306D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EE08452-C10F-4A2F-B089-D035B133306D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
